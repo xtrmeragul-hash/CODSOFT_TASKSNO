@@ -14,21 +14,26 @@ int main() {
     cin >> num2;
 
     switch (op) {
-    case '+':
-        cout << "Result: " << num1 + num2 << endl;
-        break;
-    case '-':
-        cout << "Result: " << num1 - num2 << endl;
-        break;
-    case '*':
-        cout << "Result: " << num1 * num2 << endl;
-        break;
-    case '/':
-        if (num2 != 0) {
-            cout << "Result: " << num1 / num2 << endl;
-        } else {
-            cout << "Error: Cannot divide by zero." << endl;
-        break;
-        }
-        return 0;
+        case '+':
+            cout << "Result: " << num1 + num2 << endl;
+            break;
+        case '-':
+            cout << "Result: " << num1 - num2 << endl;
+            break;
+        case '*':
+            cout << "Result: " << num1 * num2 << endl;
+            break;
+        case '/':
+            if (num2 != 0) {
+                cout << "Result: " << num1 / num2 << endl;
+            } else {
+                cout << "Error: Cannot divide by zero." << endl;
+            }
+            break;
+        default:
+            cout << "Invalid operator." << endl;
+            break;
+    }
+
+    return 0;
 }
