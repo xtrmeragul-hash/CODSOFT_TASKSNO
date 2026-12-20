@@ -32,4 +32,5 @@ int main() {
         break;
     default:
         cout << "Invalid operator." << endl;
+        return 0;
 }
