@@ -28,9 +28,7 @@ int main() {
             cout << "Result: " << num1 / num2 << endl;
         } else {
             cout << "Error: Cannot divide by zero." << endl;
-        }
         break;
-    default:
-        cout << "Invalid operator." << endl;
+        }
         return 0;
 }
